@@ -1,0 +1,6 @@
+{
+  "name": "Docker Enabled Environment",
+  "image": "mcr.microsoft.com/devcontainers/docker-in-docker:2",
+  "features": {},
+  "postCreateCommand": "docker --version"
+}
